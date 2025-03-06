@@ -29,8 +29,28 @@ API **InsideAds** позволяет:
 ```http
 authorization: token <YOUR_API_TOKEN>
 ```
-Пример:
-```http
+Пример запроса:
+```curl
+curl -X GET "https://insideads_api.hmlabs.mzon.ru/ads/getAds?userId=269654" \
+  -H "authorization: token 5c3805ffea58b6a1edbd6e23b3c57e1fac4bfaf7ab1de4126026b721e4cb2e23"
+```
+
+## Методы
+
+Получение списка объявлений
+
+**Endpoint:** /ads/getAds
+
+**Метод:** GET
+
+**Описание:** Возвращает список рекламных объявлений пользователя. А также словари.
+
+Параметры запроса:
+* userId — ваш userId (владельца токена).
+* languageCode — код языка, например, ru. (опционально)
+
+Пример запроса:
+```curl
 curl -X GET "https://insideads_api.hmlabs.mzon.ru/ads/getAds?userId=269654" \
   -H "authorization: token 5c3805ffea58b6a1edbd6e23b3c57e1fac4bfaf7ab1de4126026b721e4cb2e23"
 ```
