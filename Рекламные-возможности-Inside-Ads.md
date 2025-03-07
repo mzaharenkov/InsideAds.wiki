@@ -1,4 +1,4 @@
-![Inside Ads](https://insideads.net/Logo_White.png)
+![Inside Ads](https://insideads.net/Logo_Black_with_bg-1.png)
 
 На этой странице вы найдете описание рекламных форматов, способы списание денег (CPM, CPC, CPF), что можно рекламировать.
 
