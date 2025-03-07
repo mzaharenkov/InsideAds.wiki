@@ -28,7 +28,7 @@ authorization: token <YOUR_API_TOKEN>
 ```
 Пример запроса:
 ```curl
-curl -X GET "https://insideads_api.hmlabs.mzon.ru/ads/getAds?userId=269654" \
+curl -X GET "https://api-partners.insideads.net/ads/getAds?userId=269654" \
   -H "authorization: token 5c3805ffea58b6a1edbd6e23b3c57e1fac4bfaf7ab1de4126026b721e4cb2e23"
 ```
 
@@ -48,7 +48,7 @@ curl -X GET "https://insideads_api.hmlabs.mzon.ru/ads/getAds?userId=269654" \
 
 Пример запроса:
 ```curl
-curl -X GET "https://insideads_api.hmlabs.mzon.ru/ads/getAds?userId=269654" \
+curl -X GET "https://api-partners.insideads.net/ads/getAds?userId=269654" \
   -H "authorization: token 5c3805ffea58b6a1edbd6e23b3c57e1fac4bfaf7ab1de4126026b721e4cb2e23"
 ```
 
