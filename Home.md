@@ -1,3 +1,5 @@
+![Inside Ads](https://insideads.net/Logo_White.png)
+
 Welcome to the InsideAds wiki!
 
 # Content
