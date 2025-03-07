@@ -54,9 +54,53 @@ curl -X GET "https://api-partners.insideads.net/ads/getAds?userId=269654" \
 
 Остальные методы вы можете посмотреть в [Swagger документации](https://api-partners.insideads.net/swdocs).
 
-## Описание полей рекламного объявления
+## Модель Рекламного объявления
 
+Рекламное объявление состоит из следующий полей
 
+# Описание полей объекта объявления
+
+Ниже представлена таблица с описанием полей объекта объявления API InsideAds.
+
+| Поле                  | Тип      | Пример значения                                          | Описание                                   |
+|-----------------------|----------|----------------------------------------------------------|--------------------------------------------|
+| id                    | number   | 5031                                                     | Уникальный идентификатор объявления        |
+| channelId             | number   | -1002465792290                                           | Идентификатор канала                       |
+| createdAt             | number   | 0                                                        | Время создания (timestamp)                 |
+| userId                | number   | 269654                                                   | Идентификатор пользователя                 |
+| title                 | string   | Помогаем растить каналы                                  | Заголовок объявления                       |
+| statusUser            | string   | active                                                   | Статус пользователя                        |
+| possibleStatusString  | string   | "string"                                                 | Возможный статус в текстовом виде          |
+| category              | string   | "string"                                                 | Категория объявления                       |
+| languageCode          | string   | "string"                                                 | Код языка (например, "ru")                  |
+| targetCountries       | string   | "string"                                                 | Целевые страны                             |
+| targetCategories      | string   | "string"                                                 | Целевые категории                          |
+| targetLanguages       | string   | "string"                                                 | Целевые языки                              |
+| moderated             | number   | 0                                                        | Флаг модерации (например, 0 или 1)           |
+| moderatedReason       | number   | 0                                                        | Код причины модерации                      |
+| moderatedDate         | number   | 0                                                        | Время модерации (timestamp)                |
+| dailyBudget           | number   | 0                                                        | Ежедневный бюджет                          |
+| statsViews            | number   | 0                                                        | Количество просмотров                      |
+| statsMembers          | number   | 0                                                        | Количество участников                      |
+| statsPosts            | number   | 0                                                        | Количество постов                          |
+| statsClicks           | number   | 0                                                        | Количество кликов                          |
+| statsJoinRate         | number   | 0                                                        | Коэффициент вовлеченности                  |
+| adType                | string   | teaser или adPost                                        | Тип объявления                             |
+| costType              | string   | CPF или CPM или CPC                                      | Тип расчета стоимости                      |
+| sourceType            | string   | channel или link                                         | Тип источника                              |
+| body                  | string   | "string"                                                 | Основной текст объявления                  |
+| link                  | string   | "string"                                                 | Ссылка на объявление                       |
+| linkName              | string   | "string"                                                 | Название ссылки                            |
+| filename              | string   | "string"                                                 | Имя файла (если применимо)                 |
+| text                  | string   | "string"                                                 | Дополнительный текст                       |
+| caption               | string   | "string"                                                 | Подпись к объявлению                       |
+| removed               | number   | 0 или 1                                         | Если 1 - значит пользователь удалил сообщение       |
+| typePost              | string   | text или caption или video или animation                 | Тип публикации                             |
+| CTR                   | number   | 0                                                        | Click-Through Rate                         |
+| bid                   | number   | 400                                                      | Ставка                                     |
+| minBid                | number   | 300                                     | Минимальная возможная ставка для данного costType и  adType |
+
+*Примечание: Некоторые поля могут быть опциональными или иметь дополнительные ограничения, подробности см. в [Swagger документации](https://api-partners.insideads.net/swdocs).*
 
 
 ## Интеграция с платформой Inside Ads
