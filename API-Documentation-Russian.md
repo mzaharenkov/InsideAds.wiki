@@ -58,11 +58,7 @@ curl -X GET "https://api-partners.insideads.net/ads/getAds?userId=269654" \
 
 ## Модель Рекламного объявления
 
-Рекламное объявление состоит из следующий полей
-
-# Описание полей объекта объявления
-
-Ниже представлена таблица с описанием полей объекта объявления API InsideAds.
+Ниже представлена таблица с описанием полей объекта "ad" API InsideAds.
 
 | Поле                  | Тип      | Пример значения                                          | Описание                                   |
 |-----------------------|----------|----------------------------------------------------------|--------------------------------------------|
@@ -73,18 +69,18 @@ curl -X GET "https://api-partners.insideads.net/ads/getAds?userId=269654" \
 | title                 | string   | Помогаем растить каналы                                  | Заголовок объявления                       |
 | statusUser            | string   | active                                                   | Статус пользователя                        |
 | possibleStatusString  | string   | "string"                                                 | Возможный статус в текстовом виде          |
-| category              | string   | "string"                                                 | Категория объявления                       |
-| languageCode          | string   | "string"                                                 | Код языка (например, "ru")                  |
-| targetCountries       | string   | "string"                                                 | Целевые страны                             |
+| category              | string   | humor                                                    | Категория объявления                       |
+| languageCode          | string   | ru                                                       | Код языка (например, "ru")                  |
+| targetCountries       | string   | ['ru','kg'] или [] или ['all']                           | Целевые страны                             |
 | targetCategories      | string   | "string"                                                 | Целевые категории                          |
-| targetLanguages       | string   | "string"                                                 | Целевые языки                              |
-| moderated             | number   | 0                                                        | Флаг модерации (например, 0 или 1)           |
-| moderatedReason       | number   | 0                                                        | Код причины модерации                      |
+| targetLanguages       | string   | ['ru']  | Целевые языки. Обязательно равняется языку, на котором написало объявление                  |
+| moderated             | number   | 1                                                        | Флаг модерации (например, 0 или 1)           |
+| moderatedReason       | number   | 0                                | Код reject модерации. Причина хранится словаре moderatedReasons   |
 | moderatedDate         | number   | 0                                                        | Время модерации (timestamp)                |
-| dailyBudget           | number   | 0                                                        | Ежедневный бюджет                          |
-| statsViews            | number   | 0                                                        | Количество просмотров                      |
-| statsMembers          | number   | 0                                                        | Количество участников                      |
-| statsPosts            | number   | 0                                                        | Количество постов                          |
+| dailyBudget           | number   | 5000 (для 5$) 5$ min. 0 - не ограничен.           | Ежедневный бюджет в мили-долларах                 |
+| statsViews            | number   | 10240                                                        | Количество просмотров объявления       |
+| statsMembers          | number   | 0                                                        | Количество купленных подписчиков           |
+| statsPosts            | number   | 0                                                        | Количество постов, где был размещен тизер  |
 | statsClicks           | number   | 0                                                        | Количество кликов                          |
 | statsJoinRate         | number   | 0                                                        | Коэффициент вовлеченности                  |
 | adType                | string   | teaser или adPost                                        | Тип объявления                             |
