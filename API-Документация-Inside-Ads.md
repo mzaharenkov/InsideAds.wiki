@@ -63,40 +63,44 @@ curl -X GET "https://api-partners.insideads.net/ads/getAds?userId=269654" \
 | Поле                  | Тип      | Пример значения                                          | Описание                                   |
 |-----------------------|----------|----------------------------------------------------------|--------------------------------------------|
 | id                    | number   | 5031                                                     | Уникальный идентификатор объявления        |
-| channelId             | number   | -1002465792290                                           | Идентификатор канала                       |
-| createdAt             | number   | 0                                                        | Время создания (timestamp)                 |
+| channelId             | number   | -1002465792290                                           | Идентификатор канала, BigInt               |
+| createdAt             | number   | 1741355380                                               | Время создания (timestamp)                 |
 | userId                | number   | 269654                                                   | Идентификатор пользователя                 |
-| title                 | string   | Помогаем растить каналы                                  | Заголовок объявления                       |
 | statusUser            | string   | active                                                   | Статус пользователя                        |
 | possibleStatusString  | string   | "string"                                                 | Возможный статус в текстовом виде          |
 | category              | string   | humor                                                    | Категория объявления                       |
 | languageCode          | string   | ru                                                       | Код языка (например, "ru")                  |
+| adType                | string   | teaser или adPost                                        | Тип объявления                             |
+| costType              | string   | CPF или CPM или CPC                                      | Тип расчета стоимости                      |
+| sourceType            | string   | channel или link                                         | Тип источника                              |
+| **Финансы** |-----| ---------------------------- | -------------- |
+| bid                   | number   | 400                                                      | Ставка                                     |
+| minBid                | number   | 300                                     | Минимальная возможная ставка для данного costType и  adType |
+| dailyBudget           | number   | 5000 (для 5$) 5$ min. 0 - не ограничен.           | Ежедневный бюджет в мили-долларах                 |
+| **Настройки таргета** |-----| ---------------------------- | -------------- |
 | targetCountries       | string   | ['ru','kg'] или [] или ['all']                           | Целевые страны                             |
 | targetCategories      | string   | "string"                                                 | Целевые категории                          |
 | targetLanguages       | string   | ['ru']  | Целевые языки. Обязательно равняется языку, на котором написало объявление                  |
+| **Модерация** |-----| ---------------------------- | -------------- |
 | moderated             | number   | 1                                                        | Флаг модерации (например, 0 или 1)           |
 | moderatedReason       | number   | 0                                | Код reject модерации. Причина хранится словаре moderatedReasons   |
 | moderatedDate         | number   | 0                                                        | Время модерации (timestamp)                |
-| dailyBudget           | number   | 5000 (для 5$) 5$ min. 0 - не ограничен.           | Ежедневный бюджет в мили-долларах                 |
+| **Статистические поля** |-----| ---------------------------- | -------------- |
 | statsViews            | number   | 10240                                                        | Количество просмотров объявления       |
 | statsMembers          | number   | 0                                                        | Количество купленных подписчиков           |
 | statsPosts            | number   | 0                                                        | Количество постов, где был размещен тизер  |
 | statsClicks           | number   | 0                                                        | Количество кликов                          |
-| statsJoinRate         | number   | 0                                                        | Коэффициент вовлеченности                  |
-| adType                | string   | teaser или adPost                                        | Тип объявления                             |
-| costType              | string   | CPF или CPM или CPC                                      | Тип расчета стоимости                      |
-| sourceType            | string   | channel или link                                         | Тип источника                              |
-| body                  | string   | "string"                                                 | Основной текст объявления                  |
-| link                  | string   | "string"                                                 | Ссылка на объявление                       |
-| linkName              | string   | "string"                                                 | Название ссылки                            |
-| filename              | string   | "string"                                                 | Имя файла (если применимо)                 |
-| text                  | string   | "string"                                                 | Дополнительный текст                       |
-| caption               | string   | "string"                                                 | Подпись к объявлению                       |
-| removed               | number   | 0 или 1                                         | Если 1 - значит пользователь удалил сообщение       |
+| CTR                   | number   | 0                                                        | Click-Through Rate.                        |
+| **Контент объявления** |-----| ---------------------------- | -------------- |
+| title                 | string   | Помогаем растить каналы                                  | Заголовок объявления                       |
+| body                  | string   |                                                  | Основной текст объявления                  |
+| link                  | string   |                                                  | Ссылка на объявление                       |
+| filename              | string   |                                                  | Имя файла (если применимо)                 |
+| text                  | string   |                                                  | Дополнительный текст                       |
+| caption               | string   |                                                  | Подпись к объявлению                       |
 | typePost              | string   | text или caption или video или animation                 | Тип публикации                             |
-| CTR                   | number   | 0                                                        | Click-Through Rate                         |
-| bid                   | number   | 400                                                      | Ставка                                     |
-| minBid                | number   | 300                                     | Минимальная возможная ставка для данного costType и  adType |
+| **Служебные поля** |-----| ---------------------------- | -------------- |
+| removed               | number   | 0 или 1                                         | Если 1 - значит пользователь удалил сообщение       |
 
 *Примечание: Некоторые поля могут быть опциональными или иметь дополнительные ограничения, подробности см. в [Swagger документации](https://api-partners.insideads.net/swdocs).*
 
