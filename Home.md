@@ -1,4 +1,4 @@
-![Inside Ads](https://insideads.net/Logo_White.png)
+![Inside Ads](https://insideads.net/Logo_Black_with_bg-1.png)
 
 Welcome to the InsideAds wiki!
 
