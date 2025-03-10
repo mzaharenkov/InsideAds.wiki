@@ -67,14 +67,14 @@ curl -X GET "https://api-partners.insideads.net/ads/getAds?userId=269654" \
 | createdAt             | number   | 1741355380                                               | Время создания (timestamp)                 |
 | userId                | number   | 269654                                                   | Идентификатор пользователя                 |
 | statusUser            | string   | active                                                   | Статус пользователя                        |
-| possibleStatusString  | string   | "string"                                                 | Возможный статус в текстовом виде          |
+| possibleStatusString  | string   | Массив что можно делать с объявлением. Например: ['active'] ['onHold']         | Возможный статус в текстовом виде          |
 | category              | string   | humor                                                    | Категория объявления                       |
 | languageCode          | string   | ru                                                       | Код языка (например, "ru")                  |
 | adType                | string   | teaser или adPost                                        | Тип объявления                             |
 | costType              | string   | CPF или CPM или CPC                                      | Тип расчета стоимости                      |
 | sourceType            | string   | channel или link                                         | Тип источника                              |
 | **Финансы** |-----| ---------------------------- | -------------- |
-| bid                   | number   | 400                                                      | Ставка                                     |
+| bid                   | number   | 400                                                      | Ставка в мини долларах. Например, 400 для 0.4$            |
 | minBid                | number   | 300                                     | Минимальная возможная ставка для данного costType и  adType |
 | dailyBudget           | number   | 5000 (для 5$) 5$ min. 0 - не ограничен.           | Ежедневный бюджет в мили-долларах                 |
 | **Настройки таргета** |-----| ---------------------------- | -------------- |
