@@ -11,6 +11,7 @@
   - [CPF - Cost per Follower](#cpf-cost-per-follower)
   - [CPC - Cost per Click](#cpc-cost-per-click)
   - [CPM - Cost per Mille](#cpm-cost-per-mille)
+- [Аукцион цены](#аукцион-цены)
 
 ## Рекламные форматы
 Система поддерживает два рекламных формата. Наш собственный формат Тизеры и Классические рекламные посты.
